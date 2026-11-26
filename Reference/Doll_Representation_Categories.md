@@ -9,7 +9,7 @@ future characters and projects.
 
 1. **Robots** — the only category currently in active use across the Dolliverse. Originally built by humans;
    later came to be built by each other. See `Robot_Universals_Summary.md` for the condensed overview, or
-   `DerivationMechanisms/Characters/Robot-specific/from TepenianUniverseTimeline/Robot_Universals/` for the
+   `DerivationMechanisms/Characters/Robot-specific/Robot_Universals/` *(corrected 2026-11-18, DR-142 item 13: was "`DerivationMechanisms/Characters/Robot-specific/from TepenianUniverseTimeline/Robot_Universals/`")* for the
    full book (shared cross-series robot canon: biology, culture, the Fundamental Laws), and each project's
    own repo for project-specific robot mechanics.
 

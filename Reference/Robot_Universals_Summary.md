@@ -1,7 +1,7 @@
 # Robot Universals — Summary
 
 **The full book now lives in `DerivationMechanisms`** (a cross-project repo of derivation mechanisms, not
-canon data): `Characters/Robot-specific/from TepenianUniverseTimeline/Robot_Universals/`. This file is a
+canon data): `Characters/Robot-specific/Robot_Universals/`. This file is a
 one-page summary and pointer, kept here because `Repo_Scope.md` limits this repo to *when/where/who* — a
 generic differentiation methodology is a "how," and belongs in `DerivationMechanisms` instead.
 
