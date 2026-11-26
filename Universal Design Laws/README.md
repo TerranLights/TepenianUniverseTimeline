@@ -14,9 +14,11 @@
 When an existing project file conflicts with a law here, the law wins. The conflict is flagged for the author, not silently resolved.
 
 ## The laws
-These two were filed in `Reference/` before this section existed. They stay there, so existing links keep working, and are listed here so this section is the one index of universal laws.
+The first two were filed in `Reference/` before this section existed. They stay there, so existing links keep working, and are listed here so this section is the one index of universal laws.
 
 | Law | Applies to | File |
 |---|---|---|
 | No National Stereotypes | Locations and the people of them | `../Reference/No_National_Stereotypes.md` |
 | No Subcontinentals | Characters, cultures, references | `../Reference/No_Subcontinentals.md` |
+| Realism vs. Fun: Fun Wins *(filed 2026-11-18)* | Every game: its design, wherever realism and fun cannot both be had | `Realism_vs_Fun_Fun_Wins.md` |
+| The Main Character Is Always a Robot *(stated 2026-10-11, filed 2026-11-26)* | Every work's main character, in every medium; one exception, *Toronto Fell Out* | `Main_Character_Always_a_Robot.md` |
