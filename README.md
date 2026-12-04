@@ -12,7 +12,7 @@ single project. This applies to Inner Tepenia, the "Southern Lights" TV series, 
 series, the planned Outer Tepenia game trilogy, and any future novels, short films, movies, or Web TV series
 set in this universe. This repo is the central reference every other work draws its own facts from.
 
-## There are four main eras (possibly to be expanded) documented within this timeline reference:
+## There are five main eras (possibly to be expanded) documented within this timeline reference:
 
 ### The First Interwar Period
 - Sept. 26, 2083 to June 21st, 2564
@@ -26,7 +26,13 @@ set in this universe. This repo is the central reference every other work draws 
 - at the beginning of this timeline, there has been a global human/robot war which culminates in the exile of robots to Antarctica
 - at the end of this timeline, there has been a planetary-scale war between the robots and humans of Tepenia (i.e., New Antarctica) and the humans of Upper Earth (i.e., the rest of the world)
 - this timeline is the basis for the "Southern Lights" TV series
-- the era following this will be the basis of the Inner Tepenia top-down, turn-based, isometric CRPG
+- the era following this (the Reconstruction) will be the basis of the Inner Tepenia top-down, turn-based, isometric CRPG
+### The Reconstruction
+- mid- to late-2812 to the colonization of Mars (end date TBD)
+- depicts the interval of time beginning from the end of the Long Night War up until the colonization of Mars
+- at the beginning of this timeline, the Long Night War has ended and Amundsen Tower has been destroyed
+- this timeline is the basis for the Inner Tepenia top-down, turn-based, isometric CRPG, whose present day falls about 2822–2827
+- named by the author on 2026-12-04; previously unnamed ("the Federation's post-war era")
 ### The Solar Colonization (possibly to-be-renamed)
 - early-4th Millennium to mid-4th Millennium (exact timeline TBD)
 - depicts Mars having been fully and entirely colonized with some light orbital colonization of Jupiter and rudimentary exploration of Saturn

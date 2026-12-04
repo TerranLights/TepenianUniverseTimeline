@@ -66,9 +66,10 @@ beats above. Direction confirmed, but no content written yet:
 - [ ] Not yet started — this is scoping/flagging only, confirmed via `AskUserQuestion` on
   2026-07-23. Pick this up as its own dedicated task.
 
-- [ ] **Era 3 — The Solar Colonization** has no `Timeline.md` yet (only an empty `README.md`). Needs a real year-by-year timeline, once the era's exact date range is settled (see Reconciliation below).
-- [ ] **Era 4 — Post-Solar eras** has no `Timeline.md` yet either. Likely needs to be split into three sub-timelines matching the three planned Outer Tepenia games (Jupiter / Saturn / the Centauri binary system).
-- [ ] `to-be-integrated/universe-timeline.md` — a cross-era bridge timeline (Inner Tepenia → Cryptograph Helix) still sitting in the holding-pen folder. Needs to be reconciled and merged into the proper `Timeline Eras/` structure rather than left standalone.
+- [ ] **Era 3 — The Reconstruction** (added 2026-12-04, between the Second Interwar Period and the Solar Colonization; the later era folders were renumbered to make room) has no `Timeline.md` yet. Needs its end date (the colonization of Mars) settled, and a year-by-year timeline starting from the end of the Long Night War. *Inner Tepenia*'s present day (about 2822–2827) falls in this era.
+- [ ] **Era 4 — The Solar Colonization** has no `Timeline.md` yet (only an empty `README.md`). Needs a real year-by-year timeline, once the era's exact date range is settled (see Reconciliation below).
+- [ ] **Era 5 — Post-Solar eras** has no `Timeline.md` yet either. Likely needs to be split into three sub-timelines matching the three planned Outer Tepenia games (Jupiter / Saturn / the Centauri binary system).
+- [ ] `to-be-integrated/universe-timeline.md` — a cross-era bridge timeline (Inner Tepenia → Cryptograph Helix, i.e. the Reconstruction into the Solar Colonization) still sitting in the holding-pen folder. Needs to be reconciled and merged into the proper `Timeline Eras/` structure rather than left standalone.
 
 ### Era 1 & 2 — event detail still needed
 (both already have a fully-worked-out story-beat structure — dates/spans and cross-source beat definitions are done. Full detail lives in each file's own "Open Work" section — this is a summary, not a replacement.)
