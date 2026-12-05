@@ -33,7 +33,7 @@ set in this universe. This repo is the central reference every other work draws 
 - at the beginning of this timeline, the Long Night War has ended and Amundsen Tower has been destroyed
 - this timeline is the basis for the Inner Tepenia top-down, turn-based, isometric CRPG, whose present day falls about 2822–2827
 - named by the author on 2026-12-04; previously unnamed ("the Federation's post-war era")
-### The Solar Colonization (possibly to-be-renamed)
+### The Solar Colonization
 - early-4th Millennium to mid-4th Millennium (exact timeline TBD)
 - depicts Mars having been fully and entirely colonized with some light orbital colonization of Jupiter and rudimentary exploration of Saturn
 - this timeline is the basis for the Cryptograph Helix novel series
