@@ -814,8 +814,8 @@ unmigrated.
   - Concordia's own interwar development arc — a full 32-section document,
     `Concordia_Second_Interwar_Cultural_Sheet.md`, only partially drawn on above
     (founding order, Tower completion date) so far.
-  - Port Lockroy's developer-approved 3-phase interwar development arc
-    (`City_Vision_Notes/Port_Lockroy.md`, phases ~2564–2650s / ~2650s–2750s / late
+  - Puerto Abrigo's developer-approved 3-phase interwar development arc
+    (`City_Vision_Notes/Puerto_Abrigo.md`, phases ~2564–2650s / ~2650s–2750s / late
     Second Interwar) — a possible template for how other cities' own interwar arcs
     might be worked into this timeline's beats.
   - The fuller per-city founding roster beyond what's stated in Set-Up above

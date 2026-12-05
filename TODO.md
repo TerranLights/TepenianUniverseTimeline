@@ -24,8 +24,8 @@ No longer this repo's most urgent character gap (a real backstory design session
   - [ ] **Neumayer** (Halley subnet — spec/schematic design) — zero acknowledgment by name in Neumayer's own document, but a strong thematic fit worth developing: Neumayer's own established civic role is precision schematic/design work (it designed the Amundsen Tower itself, and per Lazar's own document, "the current-generation fabrication-synthesis chamber's schematic") — exactly the kind of design work her chain attributes to this stop.
   - [ ] **Kunlun/Mirny** (engineering) — Kunlun's own document says nothing; the connection only surfaces indirectly via Sinheung's file (formerly tracked as "Soyuz," officially renamed 2026-07-14) and the Mirny Subnet Ultra-Megasheet (and that's the *lab chamber* thread, not this construction-chain stop specifically).
   - [ ] **Byrd** (full construction) — the one stop with a real acknowledgment: `Byrd_DLC_Enrichment_Possibilities.md` explicitly names "the Mountain Pass/Calethina's-lab connection" as established precedent.
-  - [ ] **Sejong/Palmer** (stress-testing) — zero acknowledgment in Sejong's own document, despite a specific rationale now confirmed (chosen for its dense multinational population as demographic cover against Upper Earth tampering).
-  - [ ] **Port Lockroy** (shipping route) — zero acknowledgment in Port Lockroy's own document.
+  - [ ] **Contrapunto/Palmer** (stress-testing) — zero acknowledgment in Contrapunto's own document, despite a specific rationale now confirmed (chosen for its dense multinational population as demographic cover against Upper Earth tampering).
+  - [ ] **Puerto Abrigo** (shipping route) — zero acknowledgment in Puerto Abrigo's own document.
   - [ ] **Fort McMurdo** (the wartime reroute) — no explicit textual mention in Fort McMurdo's own document, even though the motive itself is now fully confirmed rather than merely inferred.
   - [ ] **Amundsen-Scott Station** (final leg, through the Tower's own site) — zero acknowledgment in Amundsen Station's own Megasheet.
 
@@ -87,7 +87,7 @@ beats above. Direction confirmed, but no content written yet:
 ### Dedicated migration tasks
 (too large to fold inline into the Timeline.md files directly — full documents in InnerTepeniaGDD, not yet brought over)
 - [ ] Concordia's own interwar development arc — a full 32-section document, `Concordia_Second_Interwar_Cultural_Sheet.md` in InnerTepeniaGDD. Only partially drawn on so far (founding order, Tower completion date).
-- [ ] Port Lockroy's developer-approved 3-phase interwar development arc (`City_Vision_Notes/Port_Lockroy.md` in InnerTepeniaGDD) — a possible template for how other cities' own interwar arcs might be worked into Era 2's beats.
+- [ ] Puerto Abrigo's developer-approved 3-phase interwar development arc (`City_Vision_Notes/Puerto_Abrigo.md` in InnerTepeniaGDD) — a possible template for how other cities' own interwar arcs might be worked into Era 2's beats.
 - [ ] The fuller per-city founding roster beyond what Era 2's Set-Up section now states (`City_Origin_Factions_Second_Interwar.md`, `Local_Cultures/*.md`, `Specs/*.md`, `Station_to_City_Map.md` in InnerTepeniaGDD).
 
 ### Reconciliation needed

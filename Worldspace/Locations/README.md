@@ -12,13 +12,18 @@ Each tier is a synthesis of the tier below it — cities roll up into subnets, s
 4. **Concordia Ultra-Megasheet** (`Worldspace/Locations-and-Levels/Concordia-City/Districts/Concordia_Ultra_Megasheet/`) — synthesizes all 13 districts.
 5. **Super-Ultra-Megasheet** (`Worldspace/Locations-and-Levels/Super_Ultra_Megasheet/`) — the whole game-world treated as one subject: all 5 Subnet Ultra-Megasheets, Byrd, Concordia's Ultra-Megasheet, Amundsen Station, and nationwide census data, plus cross-regional Patterns/Throughways documents. Marked tentative in places pending still-open city-level decisions (e.g. Byrd's own central conflict).
 
-## The six subnets and their cities (as of 2026-07-12)
+## The six subnets and their cities (as of 2026-07-12; names updated 2026-12-04)
 
-- **Halley subnet:** Abowasa, Belgrano, Halley, Lazar, Neumayer, Princess Elisabeth, Sanay, Troll
+City names follow the developer's renames of 2026-10-03 (real research stations keep their real names):
+Abowasa → Santa Luce · Sayowa → Temirötkel · Princess Elisabeth → Utstein · Port Lockroy → Puerto Abrigo ·
+Juan Carlos → Pergamino · Sejong → Contrapunto · Vostok → Ariun Nuur (its central scientific district keeps
+the name "Vostok").
+
+- **Halley subnet:** Santa Luce, Belgrano, Halley, Lazar, Neumayer, Utstein, Sanay, Troll
 - **Janbogo/Ross subnet:** Cape Adare, Denison, Dumont d'Urville, Fort McMurdo (Tepenia's historical capital), Janbogo, Scott, Zukelli
-- **Mawson subnet:** Dome Fuji, Mawson, Sayowa
-- **Mirny subnet:** Casey, Davis, Kunlun, Mirny, Shirayuki, Sinheung, Vostok, Zhongshan
-- **Palmer subnet:** Esperanza, Juan Carlos, Marambio, Palmer City (Tepenia's first city), Port Lockroy, Rothera, Sejong, Signy
+- **Mawson subnet:** Dome Fuji, Mawson, Temirötkel
+- **Mirny subnet:** Casey, Davis, Kunlun, Mirny, Shirayuki, Sinheung, Ariun Nuur, Zhongshan
+- **Palmer subnet:** Esperanza, Pergamino, Marambio, Palmer City (Tepenia's first city), Puerto Abrigo, Rothera, Contrapunto, Signy
 - **Byrd** — single-city subnet
 - **Amundsen Station** — tracked separately from the 35-city count but essential to the whole-game picture
 
@@ -26,6 +31,6 @@ Plus **Concordia** — the last surviving Tepenian city in the present day (≈2
 
 ## What's already migrated here vs. what stays referenced
 
-- Migrated: the handful of dated district-level events in `Timeline Eras/2 The Second Interwar Period/Timeline.md`'s "Confirmed Dated Events" table, city/character facts folded into specific Doll character files during backstory work (e.g. Zukelli/Janbogo's destruction, Fort McMurdo as historical capital, Casey's Megasheet existing — see `TODO.md`), and a first dedicated location file: `Worldspace/Locations/Juan_Carlos.md` — origin of Tepenia's first bureaucratic archive, later consolidated into Amundsen Station's own archive (see `Reference/World_History_Reference.md`'s Machu Picchu Border & Customs Authority section), destroyed in the Long Night War for that same function.
+- Migrated: the handful of dated district-level events in `Timeline Eras/2 The Second Interwar Period/Timeline.md`'s "Confirmed Dated Events" table, city/character facts folded into specific Doll character files during backstory work (e.g. Zukelli/Janbogo's destruction, Fort McMurdo as historical capital, Casey's Megasheet existing — see `TODO.md`), and a first dedicated location file: `Worldspace/Locations/Pergamino.md` — origin of Tepenia's first bureaucratic archive, later consolidated into Amundsen Station's own archive (see `Reference/World_History_Reference.md`'s Machu Picchu Border & Customs Authority section), destroyed in the Long Night War for that same function.
 - Referenced only: everything else above. If a future session needs deep city or district detail, go to InnerTepeniaGDD directly rather than assuming it's been brought over.
 - **Standing rule for any future location file:** a city's real-world founding nation is a GPS fact only — never a source of inherited culture, faction conflict, or in-world explanation. See `Reference/No_National_Stereotypes.md` before writing a new location's Character & Culture section.

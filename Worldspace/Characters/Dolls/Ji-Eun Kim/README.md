@@ -4,7 +4,7 @@
 - **Role / Archetype:** Master nanotech engineer; technical ally
 - **Personal timeline/timeframe:** XXXX
 - **Place of origin:** Unified Korea
-- **Primary Location(s) of Residence (if different):** Aquarius (The Labs), Concordia — hidden within the district; her testing facility (now ruins) is her last known public address. Prior stops: Sejong (King George Island, Palmer Subnet) → Zhongshan (Larsemann Hills, Mirny Subnet) → Concordia.
+- **Primary Location(s) of Residence (if different):** Aquarius (The Labs), Concordia — hidden within the district; her testing facility (now ruins) is her last known public address. Prior stops: Contrapunto (King George Island, Palmer Subnet) → Zhongshan (Larsemann Hills, Mirny Subnet) → Concordia.
 - **Affiliation(s):** Eyes of Gold (friend and technical partner, not a member)
 - **Original Doll Model:**
 - **Original Doll Manufacturer:**
@@ -43,7 +43,7 @@ Dark brown hair — almost black, with a slight wave — and dark blue-gray eyes
 - Brief Backstory Summary (abbreviated): TBD
 Ji-Eun Kim is a master nanotech engineer — one of the most technically accomplished practitioners of nanotechnology in Concordia, and possibly in the broader Tepenian Federation. She was built and trained in Unified Korea during a period when anti-robot sentiment was at an all-time high, and fought her way to the top of her field in that environment. By the late 25th century she had become recognized as one of the greatest nanotechnicians on the planet — a global reputation, not merely a Tepenian one.
 
-Following the Falkland Treaty (June 21, 2564), she was exiled to Antarctica along with the broader robot population — sent, not chosen. Her first landing was at Sejong, on King George Island. She later relocated to Zhongshan, whose cultural insularity and serious technical character suited her, before eventually moving to Concordia, drawn by a city large enough and busy enough that a person who did not want to be noticed could simply not be noticed.
+Following the Falkland Treaty (June 21, 2564), she was exiled to Antarctica along with the broader robot population — sent, not chosen. Her first landing was at Contrapunto, on King George Island. She later relocated to Zhongshan, whose cultural insularity and serious technical character suited her, before eventually moving to Concordia, drawn by a city large enough and busy enough that a person who did not want to be noticed could simply not be noticed.
 
 She continued her nanotech research after arriving in Concordia, establishing a testing facility (now in ruins) and engineering the Eyes of Gold's gold ocular prosthetics — the surgical implants that serve as that faction's rite of passage. She was a friend to the Eyes of Gold without ever being a member.
 

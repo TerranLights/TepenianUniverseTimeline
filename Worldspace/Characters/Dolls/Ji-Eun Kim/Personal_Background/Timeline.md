@@ -8,7 +8,7 @@
 * By the late 25th century: recognized as one of the greatest nanotechnicians on the planet — a global, not merely Tepenian, reputation.
 
 ## Falkland Treaty Era (2564 onward)
-* June 21, 2564: Exiled to Antarctica following the Falkland Treaty, along with the broader robot population. First landing at Sejong (King George Island, Palmer Subnet).
+* June 21, 2564: Exiled to Antarctica following the Falkland Treaty, along with the broader robot population. First landing at Contrapunto (King George Island, Palmer Subnet).
 * Relocated to Zhongshan (Larsemann Hills, Mirny Subnet).
 * Later moved to Concordia; established a nanotech testing facility and continued her research; engineered the Eyes of Gold's gold ocular prosthetics.
 

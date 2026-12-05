@@ -1,16 +1,16 @@
 # The Amundsen Station Archive & Trucking Network — Research Findings (2026-07-12)
 
-**What this is:** a full research pass across all 34 of Tepenia's city Megasheets (excluding Concordia, which has its own Ultra-Megasheet/district system), Concordia's own Ultra-Megasheet and 13 district files, the 5 Subnet Ultra-Megasheets, the Super-Ultra-Megasheet, and Amundsen Station's own Megasheet — hunting for two things: (1) any city connected to the physical trucking/data-hauling network that fed Amundsen Station's pre-Split-Brain archive, and (2) any connection anywhere in that material to Calethina. Conducted by six parallel research passes (one per subnet plus one for Concordia/Amundsen Station), each reading every assigned document in full, not just keyword-matching. This document preserves the full findings; see `Worldspace/Characters/Dolls/Calethina/README.md` and `Worldspace/Locations/Juan_Carlos.md` for the condensed, canon-integrated versions.
+**What this is:** a full research pass across all 34 of Tepenia's city Megasheets (excluding Concordia, which has its own Ultra-Megasheet/district system), Concordia's own Ultra-Megasheet and 13 district files, the 5 Subnet Ultra-Megasheets, the Super-Ultra-Megasheet, and Amundsen Station's own Megasheet — hunting for two things: (1) any city connected to the physical trucking/data-hauling network that fed Amundsen Station's pre-Split-Brain archive, and (2) any connection anywhere in that material to Calethina. Conducted by six parallel research passes (one per subnet plus one for Concordia/Amundsen Station), each reading every assigned document in full, not just keyword-matching. This document preserves the full findings; see `Worldspace/Characters/Dolls/Calethina/README.md` and `Worldspace/Locations/Pergamino.md` for the condensed, canon-integrated versions.
 
 ---
 
 ## Thread 1: The Physical Data-Hauling Network
 
-### The origin: Juan Carlos (Palmer subnet)
+### The origin: Pergamino (Palmer subnet)
 
-Already fully documented in `Worldspace/Locations/Juan_Carlos.md` and `Reference/World_History_Reference.md`. Juan Carlos was Tepenia's first bureaucratic archive; its records were copied onto physical drives and hauled deeper into Antarctica by truckers, consolidated into what became Amundsen Station's own unified pre-Split-Brain archive.
+Already fully documented in `Worldspace/Locations/Pergamino.md` and `Reference/World_History_Reference.md`. Pergamino was Tepenia's first bureaucratic archive; its records were copied onto physical drives and hauled deeper into Antarctica by truckers, consolidated into what became Amundsen Station's own unified pre-Split-Brain archive.
 
-The Palmer subnet's own README material does not elaborate further on the physical trucking route itself beyond what's already captured in the two files above — this was confirmed by a full re-read of Juan Carlos's, Sejong's, and the Palmer Subnet Ultra-Megasheet's own documents during this pass.
+The Palmer subnet's own README material does not elaborate further on the physical trucking route itself beyond what's already captured in the two files above — this was confirmed by a full re-read of Pergamino's, Contrapunto's, and the Palmer Subnet Ultra-Megasheet's own documents during this pass.
 
 ### Direct physical infrastructure links to Amundsen Station, found elsewhere
 
@@ -38,7 +38,7 @@ The Palmer subnet's own README material does not elaborate further on the physic
 
 ### Confirmed no connection
 
-Cape Adare, Denison, Dumont d'Urville, Janbogo, Zukelli (Janbogo/Ross subnet); Dome Fuji, Mawson (Mawson subnet); Casey, Davis, Mirny, Shirayuki, Vostok (Mirny subnet); Esperanza, Marambio, Palmer City, Port Lockroy, Sejong, Signy (Palmer subnet); Abowasa, Lazar, Princess Elisabeth (Halley subnet) — none of these cities' own Megasheets contain any reference to trucking, hauling, physical drives, Amundsen Station, or Hwy 22/175 specifically. Concordia's own Ultra-Megasheet, all 13 district Mega-Inits, the Amundsen Station Megasheet itself, and the Super-Ultra-Megasheet also contain **no** trucking/hauling language at all — the physical route mechanics live entirely in the city-tier documents listed above, not in any higher-level synthesis document.
+Cape Adare, Denison, Dumont d'Urville, Janbogo, Zukelli (Janbogo/Ross subnet); Dome Fuji, Mawson (Mawson subnet); Casey, Davis, Mirny, Shirayuki, Ariun Nuur (Mirny subnet); Esperanza, Marambio, Palmer City, Puerto Abrigo, Contrapunto, Signy (Palmer subnet); Santa Luce, Lazar, Utstein (Halley subnet) — none of these cities' own Megasheets contain any reference to trucking, hauling, physical drives, Amundsen Station, or Hwy 22/175 specifically. Concordia's own Ultra-Megasheet, all 13 district Mega-Inits, the Amundsen Station Megasheet itself, and the Super-Ultra-Megasheet also contain **no** trucking/hauling language at all — the physical route mechanics live entirely in the city-tier documents listed above, not in any higher-level synthesis document.
 
 ---
 
@@ -46,7 +46,7 @@ Cape Adare, Denison, Dumont d'Urville, Janbogo, Zukelli (Janbogo/Ross subnet); D
 
 ### The headline finding — her lab's chamber and the Amundsen Tower's collapse are directly linked
 
-The fabrication-synthesis chamber inside Calethina's own lab — the equipment that activates newly-sentient robots there — was manufactured at **Mountain Pass**, a since-defunct joint venture between **Vostok and Kunlun** (both Mirny subnet), located on Hwy 37. Mountain Pass's own power came from **residual overflow off the Amundsen Tower's continent-wide regulated grid** — it was too remote to support its own dedicated power infrastructure. When the Tower collapsed during the Long Night War, that supply ended permanently, and Mountain Pass's manufacturing capability died with it — but not before it had produced the specific chamber now installed at Calethina's lab.
+The fabrication-synthesis chamber inside Calethina's own lab — the equipment that activates newly-sentient robots there — was manufactured at **Mountain Pass**, a since-defunct joint venture between **Ariun Nuur and Kunlun** (both Mirny subnet), located on Hwy 37. Mountain Pass's own power came from **residual overflow off the Amundsen Tower's continent-wide regulated grid** — it was too remote to support its own dedicated power infrastructure. When the Tower collapsed during the Long Night War, that supply ended permanently, and Mountain Pass's manufacturing capability died with it — but not before it had produced the specific chamber now installed at Calethina's lab.
 
 This fact is stated independently, and almost identically, in two separate documents:
 
@@ -73,9 +73,9 @@ Across all 34 city Megasheets, all 13 Concordia district files, the Concordia Ul
 - Her degradation being tied to the Planetary Split Brain (the Mountain Pass/chamber link above is a *supply-chain* connection to the Tower's collapse, not a personal/narrative one — the two are established independently of each other)
 - Ji-Eun Kim, beyond a single bare namedrop in Zhongshan's "already named" notable-figures list, with no further explanation given there
 
-### Sejong and Port Lockroy
+### Contrapunto and Puerto Abrigo
 
-Two cities named as confirmed stops in Calethina's own construction/shipping chain — **Sejong** (stress-testing) and **Port Lockroy** (shipping route) — don't say anything about that connection in their own city Megasheets. That's expected rather than a problem to fix: her chain lives in her own character file, and this is simply the raw material for whatever gets developed about her and these two cities going forward.
+Two cities named as confirmed stops in Calethina's own construction/shipping chain — **Contrapunto** (stress-testing) and **Puerto Abrigo** (shipping route) — don't say anything about that connection in their own city Megasheets. That's expected rather than a problem to fix: her chain lives in her own character file, and this is simply the raw material for whatever gets developed about her and these two cities going forward.
 
 ---
 
@@ -109,6 +109,6 @@ A chronological reconstruction of every commit touching Calethina's files, 2026-
 
 ## What's Ready to Work On Together
 
-- If Byrd, Halley, Fort McMurdo, Neumayer, Belgrano, Zhongshan, Kunlun, or Juan Carlos ever get their own dedicated location files in this repo (following the `Worldspace/Locations/Juan_Carlos.md` precedent), the trucking/archive-network facts above are the starting material.
-- Calethina's own connections to Sejong and Port Lockroy, her holographic nature's fuller story, her Amundsen Tower evacuation role, and the personal (not just supply-chain) side of her tie to the Planetary Split Brain are all genuinely open — this document is the collected raw material for developing those together.
+- If Byrd, Halley, Fort McMurdo, Neumayer, Belgrano, Zhongshan, Kunlun, or Pergamino ever get their own dedicated location files in this repo (following the `Worldspace/Locations/Pergamino.md` precedent), the trucking/archive-network facts above are the starting material.
+- Calethina's own connections to Contrapunto and Puerto Abrigo, her holographic nature's fuller story, her Amundsen Tower evacuation role, and the personal (not just supply-chain) side of her tie to the Planetary Split Brain are all genuinely open — this document is the collected raw material for developing those together.
 - Calethina's lab sitting at the Cancer/Taurus/Capricorn corner is confirmed by the Concordia Ultra-Megasheet and Hub's own file, but nothing about her currently lives in either Cancer's or Capricorn's own district material — open the same way.

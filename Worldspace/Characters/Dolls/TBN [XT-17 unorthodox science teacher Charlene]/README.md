@@ -4,8 +4,8 @@
 - **Role / Archetype:** Unorthodox science teacher and geneticist; discovered a cost-effective, reduced-mutation-rate genetics technique
 - **Personal timeline/timeframe:** XXXX
 - **Place of origin:** (placeholder)
-- **Primary Location(s) of Residence (if different):** Vostok, East Antarctic Plateau
-- **Affiliation(s):** Vostok's Lake Vostok genetics research program; "The Fringe Curriculum" (her own independent teaching practice)
+- **Primary Location(s) of Residence (if different):** Ariun Nuur, East Antarctic Plateau
+- **Affiliation(s):** Ariun Nuur's Lake Vostok genetics research program; "The Fringe Curriculum" (her own independent teaching practice)
 - **Original Doll Model:**
 - **Original Doll Manufacturer:**
 - **Original Doll Website Catalog Page (if applicable):**
